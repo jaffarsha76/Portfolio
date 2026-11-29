@@ -25,6 +25,7 @@ const pool = mysql.createPool({
     || process.env.SPRING_DATASOURCE_PASSWORD
     || decodeURIComponent(databaseUrl.password)
     || "localportfolio",
+  ssl: { minVersion: "TLSv1.2", rejectUnauthorized: true },
   waitForConnections: true,
   connectionLimit: 10,
   charset: "utf8mb4"

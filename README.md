@@ -53,4 +53,6 @@ For a Node.js host such as Render, use:
 
 Configure `DATABASE_URL` or the individual `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, and `DB_PASSWORD` environment variables for a reachable MySQL database. The hosting platform provides `PORT`.
 
+MySQL connections require TLS 1.2 or newer and verify the server certificate.
+
 The existing Maven and Java files are retained, but `npm start` is the active deployment entry point.
